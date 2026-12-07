@@ -12,3 +12,9 @@ wheels/
 # Lichess raw data
 data/raw
 data/processed
+
+# Vim temporary files
+*.swp
+*.swo
+*.swn
+*~

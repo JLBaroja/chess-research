@@ -1,0 +1,45 @@
+gambit_id,gambit_name,offering_side,offer_san,acceptance_san,offered_piece,notes
+queens,Queen's Gambit,white,d4 d5 c4,dxc4,pawn,Not a strict material sacrifice
+kings,King's Gambit,white,e4 e5 f4,exf4,pawn,
+smith_morra,Smith-Morra Gambit,white,e4 c5 d4 cxd4 c3,dxc3,pawn,
+danish,Danish Gambit,white,e4 e5 d4 exd4 c3,dxc3,pawn,First additional pawn offer
+evans,Evans Gambit,white,e4 e5 Nf3 Nc6 Bc4 Bc5 b4,Bxb4,pawn,
+tennison,Tennison Gambit,white,Nf3 d5 e4,dxe4,pawn,
+vienna,Vienna Gambit,white,e4 e5 Nc3 Nf6 f4,exf4,pawn,
+sicilian_wing,Sicilian Wing Gambit,white,e4 c5 b4,cxb4,pawn,
+french_wing,French Wing Gambit,white,e4 e6 Nf3 d5 e5 c5 b4,cxb4,pawn,
+blackmar_diemer,Blackmar-Diemer Gambit,white,d4 d5 e4 dxe4 Nc3 Nf6 f3,exf3,pawn,Second pawn offer
+goring,Goring Gambit,white,e4 e5 Nf3 Nc6 d4 exd4 c3,dxc3,pawn,
+staunton,Staunton Gambit,white,d4 f5 e4,fxe4,pawn,
+reti,Reti Gambit,white,Nf3 d5 c4,dxc4,pawn,
+halloween,Halloween Gambit,white,e4 e5 Nf3 Nc6 Nc3 Nf6 Nxe5,Nxe5,knight,
+cochrane,Cochrane Gambit,white,e4 e5 Nf3 Nf6 Nxe5 d6 Nxf7,Kxf7,knight,
+fried_liver,Fried Liver Attack,white,e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5 Nxf7,Kxf7,knight,Response to check
+jerome,Jerome Gambit,white,e4 e5 Nf3 Nc6 Bc4 Bc5 Bxf7+,Kxf7,bishop,Response to check
+omega,Omega Gambit,white,d4 Nf6 e4,Nxe4,pawn,
+williams,Williams Gambit,white,f4 d5 e4,dxe4,pawn,
+italian,Italian Gambit,white,e4 e5 Nf3 Nc6 Bc4 Bc5 d4,exd4;Bxd4,pawn,Multiple captures
+englund,Englund Gambit,black,d4 e5,dxe5,pawn,
+budapest,Budapest Gambit,black,d4 Nf6 c4 e5,dxe5,pawn,
+albin,Albin Countergambit,black,d4 d5 c4 e5,dxe5,pawn,
+falkbeer,Falkbeer Countergambit,black,e4 e5 f4 d5,exd5,pawn,
+from,From's Gambit,black,f4 e5,fxe5,pawn,
+benko,Benko Gambit,black,d4 Nf6 c4 c5 d5 b5,cxb5,pawn,First stage
+latvian,Latvian Gambit,black,e4 e5 Nf3 f5,exf5;Nxe5,pawn,Includes capture of different pawn
+elephant,Elephant Gambit,black,e4 e5 Nf3 d5,exd5;Nxe5,pawn,Includes capture of different pawn
+busch_gass,Busch-Gass Gambit,black,e4 e5 Nf3 Bc5,Nxe5,pawn,Offered pawn did not just move
+blackburne_shilling,Blackburne Shilling Gambit,black,e4 e5 Nf3 Nc6 Bc4 Nd4,Nxe5,pawn,Tactical trap
+rousseau,Rousseau Gambit,black,e4 e5 Nf3 Nc6 Bc4 f5,exf5,pawn,
+schliemann,Schliemann Gambit,black,e4 e5 Nf3 Nc6 Bb5 f5,exf5,pawn,
+marshall,Marshall Attack,black,e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d5,exd5,pawn,
+duras,Duras Gambit,black,e4 f5,exf5,pawn,
+philidor,Philidor Countergambit,black,e4 e5 Nf3 d6 d4 f5,exf5,pawn,
+icelandic,Icelandic-Palme Gambit,black,e4 d5 exd5 Nf6 c4 e6,dxe6,pawn,
+blumenfeld,Blumenfeld Countergambit,black,d4 Nf6 c4 e6 Nf3 c5 d5 b5,cxb5;dxe6,pawn,Includes capture of different pawn
+calabrese,Calabrese Countergambit,black,e4 e5 Bc4 f5,exf5,pawn,
+jaenisch_english,Jaenisch Gambit (English),black,c4 b5,cxb5,pawn,
+lemberger,Lemberger Countergambit,black,d4 d5 e4 dxe4 Nc3 e5,dxe5,pawn,
+stafford,Stafford Gambit,black,e4 e5 Nf3 Nf6 Nxe5 Nc6,Nxc6,knight,Pawn already captured; knight exchange proxy
+urusov,Urusov Gambit,white,e4 e5 Bc4 Nf6 d4,exd4,pawn,Early offer proxy; later defining continuation not required
+scotch,Scotch Gambit,white,e4 e5 Nf3 Nc6 d4 exd4 Bc4,,,"Defining continuation after pawn capture; count position only, acceptance undefined"
+traxler,Traxler Counterattack,black,e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5,Nxf7;Bxf7+,pawn,Alternative tactical captures of f7
